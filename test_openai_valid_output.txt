@@ -1,0 +1,2 @@
+Set test key
+Error with test key: Error code: 401 - {'error': {'message': 'Incorrect API key provided: sk-test1***************************9012. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'code': 'invalid_api_key', 'param': None}}

@@ -1,0 +1,20 @@
+test_post_to_instagram_mock (test_social_media_manager.TestAPIPosting.test_post_to_instagram_mock) ... ok
+test_post_to_linkedin_mock (test_social_media_manager.TestAPIPosting.test_post_to_linkedin_mock) ... ok
+test_post_to_twitter_mock (test_social_media_manager.TestAPIPosting.test_post_to_twitter_mock) ... ok
+test_generate_content_calendar (test_social_media_manager.TestCalendarGeneration.test_generate_content_calendar) ... ok
+test_generate_sample_content (test_social_media_manager.TestCalendarGeneration.test_generate_sample_content) ... ok
+test_parse_crew_content (test_social_media_manager.TestCalendarGeneration.test_parse_crew_content) ... ok
+test_content_themes (test_social_media_manager.TestConfiguration.test_content_themes) ... ok
+test_platforms (test_social_media_manager.TestConfiguration.test_platforms) ... ok
+test_posting_schedule (test_social_media_manager.TestConfiguration.test_posting_schedule) ... ok
+test_format_instagram_content (test_social_media_manager.TestPlatforms.test_format_instagram_content) ... ok
+test_format_linkedin_content (test_social_media_manager.TestPlatforms.test_format_linkedin_content) ... ok
+test_format_twitter_content (test_social_media_manager.TestPlatforms.test_format_twitter_content) ... ok
+test_get_platform_formatter (test_social_media_manager.TestPlatforms.test_get_platform_formatter) ... ok
+test_generate_agent_collaboration_report (test_social_media_manager.TestReports.test_generate_agent_collaboration_report) ... ok
+test_generate_performance_reports (test_social_media_manager.TestReports.test_generate_performance_reports) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 5.587s
+
+OK

@@ -1,0 +1,24 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.0.1, pluggy-1.6.0 -- C:\Crew AI Social Media Manager\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Crew AI Social Media Manager
+plugins: anyio-4.11.0, langsmith-0.4.43
+collecting ... collected 15 items
+
+test_social_media_manager.py::TestPlatforms::test_format_instagram_content PASSED [  6%]
+test_social_media_manager.py::TestPlatforms::test_format_linkedin_content PASSED [ 13%]
+test_social_media_manager.py::TestPlatforms::test_format_twitter_content PASSED [ 20%]
+test_social_media_manager.py::TestPlatforms::test_get_platform_formatter PASSED [ 26%]
+test_social_media_manager.py::TestCalendarGeneration::test_generate_content_calendar PASSED [ 33%]
+test_social_media_manager.py::TestCalendarGeneration::test_generate_sample_content PASSED [ 40%]
+test_social_media_manager.py::TestCalendarGeneration::test_parse_crew_content PASSED [ 46%]
+test_social_media_manager.py::TestReports::test_generate_agent_collaboration_report PASSED [ 53%]
+test_social_media_manager.py::TestReports::test_generate_performance_reports PASSED [ 60%]
+test_social_media_manager.py::TestAPIPosting::test_post_to_instagram_mock PASSED [ 66%]
+test_social_media_manager.py::TestAPIPosting::test_post_to_linkedin_mock PASSED [ 73%]
+test_social_media_manager.py::TestAPIPosting::test_post_to_twitter_mock PASSED [ 80%]
+test_social_media_manager.py::TestConfiguration::test_content_themes PASSED [ 86%]
+test_social_media_manager.py::TestConfiguration::test_platforms PASSED   [ 93%]
+test_social_media_manager.py::TestConfiguration::test_posting_schedule PASSED [100%]
+
+============================= 15 passed in 25.13s =============================

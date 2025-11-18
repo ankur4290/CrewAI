@@ -1,0 +1,15 @@
+WARNING:config:Missing optional environment variables (some features may not work): LINKEDIN_ACCESS_TOKEN, LINKEDIN_CLIENT_ID, INSTAGRAM_ACCESS_TOKEN, INSTAGRAM_USER_ID
+INFO:crewai.cli.config:Using config path: C:\Users\ANKUR YADAV\.config\crewai\settings.json
+INFO:config:Twitter API client initialized successfully
+INFO:config:Content calendar generated with 1085 posts
+INFO:config:Agent collaboration report generated
+ERROR:config:Error fetching Twitter engagement: 500 Internal Server Error
+ERROR:config:LinkedIn API error: {"status":401,"serviceErrorCode":65600,"code":"INVALID_ACCESS_TOKEN","message":"Invalid access token"}
+ERROR:config:Instagram API error: {"error":{"message":"Invalid OAuth 2.0 Access Token","type":"IGApiException","code":190,"error_data":{},"fbtrace_id":"A2hggo8l1b-i534WIGPBO8y"}}
+WARNING:config:No real data available, falling back to simulated data
+INFO:config:Performance charts generated
+----------------------------------------------------------------------
+Ran 15 tests in 5.527s
+
+OK
+Tests run: 15, Failures: 0, Errors: 0

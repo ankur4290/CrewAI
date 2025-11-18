@@ -1,0 +1,15 @@
+WARNING:config:Missing optional environment variables (some features may not work): LINKEDIN_ACCESS_TOKEN, LINKEDIN_CLIENT_ID, INSTAGRAM_ACCESS_TOKEN, INSTAGRAM_USER_ID
+INFO:crewai.cli.config:Using config path: C:\Users\ANKUR YADAV\.config\crewai\settings.json
+INFO:config:Twitter API client initialized successfully
+test_format_instagram_content (test_social_media_manager.TestPlatforms.test_format_instagram_content) ... ok
+test_format_linkedin_content (test_social_media_manager.TestPlatforms.test_format_linkedin_content) ... ok
+test_format_twitter_content (test_social_media_manager.TestPlatforms.test_format_twitter_content) ... ok
+test_get_platform_formatter (test_social_media_manager.TestPlatforms.test_get_platform_formatter) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
+Tests run: 4
+Failures: 0
+Errors: 0

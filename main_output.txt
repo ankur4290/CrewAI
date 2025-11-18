@@ -1,0 +1,171 @@
+WARNING:config:Missing optional environment variables (some features may not work): LINKEDIN_ACCESS_TOKEN, LINKEDIN_CLIENT_ID, INSTAGRAM_ACCESS_TOKEN, INSTAGRAM_USER_ID
+INFO:config:Twitter API client initialized successfully
+INFO:config:Starting CrewAI pipeline...
+┌────────────────────────── Crew Execution Started ───────────────────────────┐
+│                                                                             │
+│  Crew Execution Started                                                     │
+│  Name: crew                                                                 │
+│  ID: aa79f557-cff4-4643-809b-99539c7b9004                                   │
+│  Tool Args:                                                                 │
+│                                                                             │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────── 🤖 Agent Started ──────────────────────────────┐
+│                                                                             │
+│  Agent: Content Creator                                                     │
+│                                                                             │
+│  Task: Generate 5 creative post ideas for each theme: Technology, AI,       │
+│  Business, Lifestyle, Education. Each idea should be engaging and suitable  │
+│  for social media.                                                          │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+ERROR:root:OpenAI API call failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+ERROR:root:OpenAI API call failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}[0m
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}[0m
+🚀 Crew: crew
+└── 📋 Task: 1222d934-7fba-4bbc-bbc4-d93653f75347
+    Status: Executing Task...┌───────────────────────────────── LLM Error ─────────────────────────────────┐
+│                                                                             │
+│  ❌ LLM Call Failed                                                         │
+│  Error: OpenAI API call failed: Error code: 401 - {'error': {'message':     │
+│  'Incorrect API key provided: your_ope************here. You can find your   │
+│  API key at https://platform.openai.com/account/api-keys.', 'type':         │
+│  'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}        │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌───────────────────────────────── LLM Error ─────────────────────────────────┐
+│                                                                             │
+│  ❌ LLM Call Failed                                                         │
+│  Error: OpenAI API call failed: Error code: 401 - {'error': {'message':     │
+│  'Incorrect API key provided: your_ope************here. You can find your   │
+│  API key at https://platform.openai.com/account/api-keys.', 'type':         │
+│  'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}        │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌───────────────────────────── 🤖 Agent Started ──────────────────────────────┐
+│                                                                             │
+│  Agent: Content Creator                                                     │
+│                                                                             │
+│  Task: Generate 5 creative post ideas for each theme: Technology, AI,       │
+│  Business, Lifestyle, Education. Each idea should be engaging and suitable  │
+│  for social media.                                                          │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+ERROR:root:OpenAI API call failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+ERROR:root:OpenAI API call failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}[0m
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}[0m
+🚀 Crew: crew
+└── 📋 Task: 1222d934-7fba-4bbc-bbc4-d93653f75347
+    Status: Executing Task...
+    └── ❌ LLM Failed┌───────────────────────────────── LLM Error ─────────────────────────────────┐
+│                                                                             │
+│  ❌ LLM Call Failed                                                         │
+│  Error: OpenAI API call failed: Error code: 401 - {'error': {'message':     │
+│  'Incorrect API key provided: your_ope************here. You can find your   │
+│  API key at https://platform.openai.com/account/api-keys.', 'type':         │
+│  'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}        │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────── LLM Error ─────────────────────────────────┐
+│                                                                             │
+│  ❌ LLM Call Failed                                                         │
+│  Error: OpenAI API call failed: Error code: 401 - {'error': {'message':     │
+│  'Incorrect API key provided: your_ope************here. You can find your   │
+│  API key at https://platform.openai.com/account/api-keys.', 'type':         │
+│  'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}        │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌───────────────────────────── 🤖 Agent Started ──────────────────────────────┐
+│                                                                             │
+│  Agent: Content Creator                                                     │
+│                                                                             │
+│  Task: Generate 5 creative post ideas for each theme: Technology, AI,       │
+│  Business, Lifestyle, Education. Each idea should be engaging and suitable  │
+│  for social media.                                                          │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+
+INFO:httpx:HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+ERROR:root:OpenAI API call failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+ERROR:root:OpenAI API call failed: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+ERROR:config:Error in social media manager: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}[0m
+[91mAn unknown error occurred. Please check the details below.[0m
+[91mError details: Error code: 401 - {'error': {'message': 'Incorrect API key provided: your_ope************here. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}[0m
+🚀 Crew: crewCrewAI Social Media Manager Results:
+None
+
+Starting continuous scheduler for timed posts...
+
+└── 📋 Task: 1222d934-7fba-4bbc-bbc4-d93653f75347
+    Status: INFO:config:Starting scheduler...
+Executing Task...
+    INFO:config:Scheduler thread started
+├── Scheduler is running. Posts will be published at scheduled times.
+Press Ctrl+C to stop.
+❌ LLM Failed
+    └── ❌ LLM Failed
+┌───────────────────────────────── LLM Error ─────────────────────────────────┐
+│                                                                             │
+│  ❌ LLM Call Failed                                                         │
+│  Error: OpenAI API call failed: Error code: 401 - {'error': {'message':     │
+│  'Incorrect API key provided: your_ope************here. You can find your   │
+│  API key at https://platform.openai.com/account/api-keys.', 'type':         │
+│  'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}        │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌───────────────────────────────── LLM Error ─────────────────────────────────┐
+│                                                                             │
+│  ❌ LLM Call Failed                                                         │
+│  Error: OpenAI API call failed: Error code: 401 - {'error': {'message':     │
+│  'Incorrect API key provided: your_ope************here. You can find your   │
+│  API key at https://platform.openai.com/account/api-keys.', 'type':         │
+│  'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}        │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────── Crew Failure ────────────────────────────────┐
+│                                                                             │
+│  Crew Execution Failed                                                      │
+│  Name: crew                                                                 │
+│  ID: aa79f557-cff4-4643-809b-99539c7b9004                                   │
+│  Tool Args:                                                                 │
+│  Final Output:                                                              │
+│                                                                             │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────── Task Failure ────────────────────────────────┐
+│                                                                             │
+│  Task Failed                                                                │
+│  Name: 1222d934-7fba-4bbc-bbc4-d93653f75347                                 │
+│  Agent: Content Creator                                                     │
+│  Tool Args:                                                                 │
+│                                                                             │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+
+
+┌────────────────────────────── Tracing Status ───────────────────────────────┐
+│                                                                             │
+│  Info: Tracing is disabled.                                                 │
+│                                                                             │
+│  To enable tracing, do any one of these:                                    │
+│  • Set tracing=True in your Crew/Flow code                                  │
+│  • Set CREWAI_TRACING_ENABLED=true in your project's .env file              │
+│  • Run: crewai traces enable                                                │
+│                                                                             │
+└─────────────────────────────────────────────────────────────────────────────┘

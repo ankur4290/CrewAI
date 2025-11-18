@@ -32,19 +32,52 @@ A multi-agent system built with CrewAI that automates social media content creat
 3. Set up environment variables in a `.env` file:
    ```
    OPENAI_API_KEY=your_openai_api_key
+
+   # Twitter OAuth 1.0a tokens (get from Twitter Developer Portal)
    TWITTER_API_KEY=your_twitter_api_key
    TWITTER_API_SECRET=your_twitter_api_secret
    TWITTER_ACCESS_TOKEN=your_twitter_access_token
    TWITTER_ACCESS_TOKEN_SECRET=your_twitter_access_token_secret
-   LINKEDIN_EMAIL=your_linkedin_email
-   LINKEDIN_PASSWORD=your_linkedin_password
-   INSTAGRAM_USERNAME=your_instagram_username
-   INSTAGRAM_PASSWORD=your_instagram_password
+
+   # LinkedIn OAuth 2.0 tokens (use official LinkedIn API)
+   LINKEDIN_ACCESS_TOKEN=your_linkedin_access_token
+   LINKEDIN_CLIENT_ID=your_linkedin_client_id
+
+   # Instagram Basic Display API tokens (limited functionality)
+   INSTAGRAM_ACCESS_TOKEN=your_instagram_access_token
+   INSTAGRAM_USER_ID=your_instagram_user_id
    ```
+
+### API Setup Instructions
+
+#### Twitter/X API
+1. Go to [Twitter Developer Portal](https://developer.twitter.com/)
+2. Create a new app or use existing one
+3. Generate OAuth 1.0a tokens (API Key, API Secret, Access Token, Access Token Secret)
+4. Enable write permissions for posting
+
+#### LinkedIn API
+1. Go to [LinkedIn Developer Network](https://developer.linkedin.com/)
+2. Create an app with UGC (User Generated Content) permissions
+3. Get OAuth 2.0 access token with `w_member_social` scope
+4. Use the official LinkedIn API (not the unofficial linkedin-api library)
+
+#### Instagram API
+1. Use Instagram Basic Display API for basic functionality
+2. Note: For posting capabilities, you'll need Instagram Graph API (Business account required)
+3. Get access token and user ID from Meta Developer Console
+
+**Security Note**: Never commit API keys to version control. Use environment variables and the `.env` file.
 
 ## Usage
 
-### Running the Full System
+### Web Interface (Recommended)
+```bash
+python main.py web
+```
+Then open your browser to `http://localhost:5000`
+
+### Command Line Interface
 ```bash
 python main.py
 ```
@@ -58,6 +91,14 @@ python generate_calendar.py
 ```bash
 python generate_reports.py
 ```
+
+## Web Interface Features
+
+- **Dashboard**: Overview of posts, quick actions, and system status
+- **Content Generation**: Generate new content using CrewAI agents
+- **Post Scheduling**: Schedule posts across multiple platforms
+- **Analytics**: View performance metrics and engagement data
+- **User Management**: Register/login system for multi-user support
 
 ## Project Structure
 
@@ -123,13 +164,16 @@ The system is highly configurable through `config.py`:
 
 ## Technologies Used
 
-- **CrewAI**: Multi-agent framework
-- **OpenAI GPT-4**: Language model for content generation
-- **Pandas**: Data manipulation and analysis
-- **Matplotlib**: Data visualization
-- **Tweepy**: Twitter API integration
-- **LinkedIn API**: LinkedIn integration
-- **Instabot**: Instagram automation
+- **CrewAI**: Multi-agent framework for orchestrating AI agents
+- **OpenAI GPT-4**: Language model for content generation and analysis
+- **Pandas**: Data manipulation and analysis for reports
+- **Matplotlib**: Data visualization for performance charts
+- **Tweepy**: Official Twitter/X API client for posting and analytics
+- **LinkedIn API**: Official LinkedIn API for professional networking posts
+- **Instagram Basic Display API**: Instagram API for basic media access
+- **Schedule**: Library for timed task execution
+- **OAuth Libraries**: Secure authentication for social media APIs
+- **Pytest**: Unit testing framework for code reliability
 
 ## Future Enhancements
 

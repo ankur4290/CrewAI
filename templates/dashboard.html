@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - CrewAI Social Media Manager{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-tasks"></i> Quick Actions</h5>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <form method="post" action="{{ url_for('generate_content') }}">
+                            <button type="submit" class="btn btn-primary btn-lg w-100 mb-3">
+                                <i class="fas fa-magic"></i> Generate Content
+                            </button>
+                        </form>
+                    </div>
+                    <div class="col-md-6">
+                        <form method="post" action="{{ url_for('schedule_posts') }}">
+                            <button type="submit" class="btn btn-success btn-lg w-100 mb-3">
+                                <i class="fas fa-calendar-alt"></i> Schedule Posts
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mt-4">
+            <div class="card-header">
+                <h5><i class="fas fa-list"></i> Recent Posts</h5>
+            </div>
+            <div class="card-body">
+                {% if posts %}
+                    <div class="list-group">
+                        {% for post in posts %}
+                            <div class="list-group-item">
+                                <div class="d-flex w-100 justify-content-between">
+                                    <h6 class="mb-1">{{ post.platform }} - {{ post.theme }}</h6>
+                                    <small class="text-muted">{{ post.scheduled_time.strftime('%Y-%m-%d %H:%M') if post.scheduled_time else 'Not scheduled' }}</small>
+                                </div>
+                                <p class="mb-1">{{ post.content[:100] }}...</p>
+                                <small class="text-muted">
+                                    Status: <span class="badge bg-{{ 'success' if post.status == 'posted' else 'warning' if post.status == 'scheduled' else 'danger' }}">{{ post.status }}</span>
+                                    {% if post.hashtags %}
+                                        <br>Hashtags: {{ post.hashtags }}
+                                    {% endif %}
+                                </small>
+                            </div>
+                        {% endfor %}
+                    </div>
+                {% else %}
+                    <p class="text-muted">No posts yet. Generate content to get started!</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-chart-pie"></i> Statistics</h5>
+            </div>
+            <div class="card-body">
+                <div class="row text-center">
+                    <div class="col-6">
+                        <h3 class="text-primary">{{ total_posts }}</h3>
+                        <small class="text-muted">Total Posts</small>
+                    </div>
+                    <div class="col-6">
+                        <h3 class="text-success">{{ posted_posts }}</h3>
+                        <small class="text-muted">Posted</small>
+                    </div>
+                </div>
+                <hr>
+                <div class="row text-center">
+                    <div class="col-12">
+                        <h4 class="text-info">{{ total_engagement }}</h4>
+                        <small class="text-muted">Total Engagement</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card mt-4">
+            <div class="card-header">
+                <h5><i class="fas fa-info-circle"></i> System Status</h5>
+            </div>
+            <div class="card-body">
+                <div class="alert alert-info">
+                    <strong>API Status:</strong> Connected (Simulated Mode)
+                </div>
+                <div class="alert alert-success">
+                    <strong>Agents:</strong> 4 Active
+                </div>
+                <div class="alert alert-warning">
+                    <strong>Note:</strong> Using simulated data. Configure real API keys for live posting.
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

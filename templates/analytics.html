@@ -1,0 +1,142 @@
+{% extends "base.html" %}
+
+{% block title %}Analytics - CrewAI Social Media Manager{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-chart-bar"></i> Performance Analytics</h5>
+            </div>
+            <div class="card-body">
+                <canvas id="analyticsChart" width="400" height="200"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header">
+                <h5><i class="fas fa-table"></i> Detailed Analytics</h5>
+            </div>
+            <div class="card-body">
+                {% if analytics %}
+                    <div class="table-responsive">
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Platform</th>
+                                    <th>Likes</th>
+                                    <th>Shares</th>
+                                    <th>Comments</th>
+                                    <th>Impressions</th>
+                                    <th>Engagement Rate</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for analytic in analytics %}
+                                    <tr>
+                                        <td>{{ analytic.date.strftime('%Y-%m-%d') }}</td>
+                                        <td>
+                                            <span class="badge bg-{{ 'primary' if analytic.platform == 'Twitter' else 'info' if analytic.platform == 'LinkedIn' else 'warning' }}">
+                                                {{ analytic.platform }}
+                                            </span>
+                                        </td>
+                                        <td>{{ analytic.likes }}</td>
+                                        <td>{{ analytic.shares }}</td>
+                                        <td>{{ analytic.comments }}</td>
+                                        <td>{{ analytic.impressions }}</td>
+                                        <td>{{ "%.2f"|format(analytic.engagement_rate) }}%</td>
+                                    </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                {% else %}
+                    <p class="text-muted">No analytics data available. Generate reports to see performance metrics.</p>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-3">
+        <div class="card text-center">
+            <div class="card-body">
+                <h3 class="text-primary" id="totalLikes">0</h3>
+                <p class="card-text">Total Likes</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center">
+            <div class="card-body">
+                <h3 class="text-success" id="totalShares">0</h3>
+                <p class="card-text">Total Shares</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center">
+            <div class="card-body">
+                <h3 class="text-info" id="totalComments">0</h3>
+                <p class="card-text">Total Comments</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-center">
+            <div class="card-body">
+                <h3 class="text-warning" id="avgEngagement">0%</h3>
+                <p class="card-text">Avg Engagement Rate</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    // Fetch analytics summary
+    fetch('/api/analytics/summary')
+        .then(response => response.json())
+        .then(data => {
+            document.getElementById('totalLikes').textContent = data.total_likes;
+            document.getElementById('totalShares').textContent = data.total_shares;
+            document.getElementById('totalComments').textContent = data.total_comments;
+            document.getElementById('avgEngagement').textContent = data.avg_engagement_rate.toFixed(2) + '%';
+        });
+
+    // Create analytics chart
+    const ctx = document.getElementById('analyticsChart').getContext('2d');
+    new Chart(ctx, {
+        type: 'line',
+        data: {
+            labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+            datasets: [{
+                label: 'Engagement Rate',
+                data: [12, 19, 15, 25, 22, 30],
+                borderColor: 'rgb(75, 192, 192)',
+                tension: 0.1
+            }]
+        },
+        options: {
+            responsive: true,
+            plugins: {
+                title: {
+                    display: true,
+                    text: 'Monthly Engagement Trends'
+                }
+            }
+        }
+    });
+});
+</script>
+{% endblock %}
